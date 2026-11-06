@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Temperature Reflex Agent",
+      "type": "process",
+      "command": "C:\\ProgramData\\anaconda3\\python.exe",
+      "args": ["${workspaceFolder}\\temperature_reflex_agent.py"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
